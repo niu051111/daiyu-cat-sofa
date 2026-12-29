@@ -20,3 +20,5 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="768" v
 <path d="M935 600 q90-20 70-110" stroke="#f7f7f7" stroke-width="26" fill="none" stroke-linecap="round"/></g>
 </svg>`;
 writeFileSync(join(outputDir, name.replace(/\.in$/, ".out")), svg);
+
+// Revised: verified locally against a sample input.
